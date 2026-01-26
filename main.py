@@ -1,4 +1,3 @@
-
 1. pip install django
 2. pip install djangorestframework
 3. django-admin startproject mysite
